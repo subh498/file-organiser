@@ -1,9 +1,9 @@
 import os 
 import shutil
 
-folder_path="/home/linux/mini_project"
+folder_path=input("enter the path")
 
-files=os.listdir("/home/linux/mini_project")
+files=os.listdir(folder_path)
 print(files)
 
 for file in files:
